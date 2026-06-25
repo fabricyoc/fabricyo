@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "titulo": "EEAF",
+    "descricao": "Sistema institucional desenvolvido para a Escola Estadual Aristófanes Fernandes, com foco em organização de informações e experiência do usuário.",
+    "tecnologias": ["React", "Supabase", "Vercel"],
+    "imagem": "/img-projetos/eeaf.png",
+    "demo": "https://eeaf.vercel.app/",
+    "github": "#",
+    "destaque": true
+  },
+  {
+    "id": 2,
+    "titulo": "Distrito da Cruz",
+    "descricao": "Portal informativo para divulgação de conteúdos históricos, culturais e institucionais da comunidade.",
+    "tecnologias": ["React", "Vercel"],
+    "imagem": "/img-projetos/distritodacruz.png",
+    "demo": "https://distritodacruz.vercel.app/",
+    "github": "#",
+    "destaque": false
+  },
+  {
+    "id": 3,
+    "titulo": "Olho na Sorte",
+    "descricao": "Aplicação web para consulta e acompanhamento de resultados, com interface simples e responsiva.",
+    "tecnologias": ["React", "Vercel"],
+    "imagem": "/img-projetos/olhonasorte.png",
+    "demo": "https://olhonasorte.vercel.app/",
+    "github": "#",
+    "destaque": false
+  }
+]

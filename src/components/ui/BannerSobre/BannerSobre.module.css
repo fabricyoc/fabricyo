@@ -1,0 +1,84 @@
+.bannerSobre {
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+
+.content {
+  max-width: 900px;
+  text-align: center;
+}
+
+.bannerSobre h1 {
+  font-size: 2.8rem;
+  color: var(--orange-900);
+  margin-bottom: 1rem;
+}
+
+.bannerSobre h1 span {
+  color: var(--orange-400);
+}
+
+.descricao {
+  font-size: 1.1rem;
+  color: var(--orange-black);
+  line-height: 1.8;
+
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.divisor {
+  width: 80px;
+  height: 3px;
+  background: var(--orange-400);
+  margin: 2rem auto;
+  border-radius: 10px;
+}
+
+.subtitulo {
+  color: var(--orange-900);
+  margin-bottom: 1.5rem;
+}
+
+.tecnologias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.techItem {
+  background: var(--white);
+  border: 1px solid var(--orange-100);
+  border-radius: 12px;
+
+  padding: 0.8rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 0.5rem;
+
+  transition: 0.3s;
+
+  box-shadow: 1px 1px 5px var(--orange-600);
+}
+
+.techItem:hover {
+  transform: translateY(-5px);
+  border-color: var(--orange-400);
+}
+
+.techItem img {
+  width: 38px;
+  height: 38px;
+}
+
+.techItem span {
+  font-size: 0.85rem;
+  color: var(--orange-900);
+  font-weight: 600;
+}

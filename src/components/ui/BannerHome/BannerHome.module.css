@@ -1,0 +1,137 @@
+.bannerHome {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 2rem 5%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* FUNDO DECORATIVO */
+.bannerHome::before {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+
+  background: radial-gradient(
+    circle,
+    var(--orange-100),
+    transparent 70%
+  );
+
+  top: -100px;
+  left: -100px;
+
+  z-index: 0;
+}
+
+/* CONTEÚDO */
+.content {
+  max-width: 600px;
+  z-index: 1;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--orange-50);
+  color: var(--orange-900);
+
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+
+  font-size: 0.85rem;
+  font-weight: 600;
+
+  margin-bottom: 1rem;
+  border: 1px solid var(--orange-100);
+}
+
+/* TÍTULO */
+.content h1 {
+  font-size: 3rem;
+  color: var(--orange-900);
+  margin-bottom: 1rem;
+}
+
+.content h1 span {
+  color: var(--orange-400);
+}
+
+/* TEXTO */
+.content p {
+  font-size: 1.1rem;
+  color: var(--orange-black);
+  line-height: 1.7;
+
+  margin-bottom: 2rem;
+}
+
+/* BOTÃO */
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  background: var(--orange-400);
+  color: white;
+
+  padding: 0.9rem 1.4rem;
+  border-radius: 12px;
+
+  text-decoration: none;
+  font-weight: 600;
+
+  transition: 0.3s;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.button:hover {
+  background: var(--orange-500);
+  transform: translateY(-3px);
+}
+
+/* IMAGEM */
+.imageWrapper {
+  z-index: 1;
+  position: relative;
+}
+
+.foto {
+  width: 380px;
+  height: 380px;
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  border: 5px solid var(--orange-100);
+
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+
+  transition: 0.4s ease;
+}
+
+.foto:hover {
+  transform: scale(1.05);
+  border-color: var(--orange-400);
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .bannerHome {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .content h1 {
+    font-size: 2.2rem;
+  }
+
+  .foto {
+    width: 280px;
+    height: 280px;
+  }
+}

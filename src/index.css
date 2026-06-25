@@ -1,0 +1,77 @@
+/* reset global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* fonte padrão Fira_Sans */
+@font-face {
+  font-family: 'Fira Sans';
+  src: url('./assets/fonts/Fira_Sans/FiraSans-Regular.ttf');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Fira Sans';
+  src: url('./assets/fonts/Fira_Sans/FiraSans-Bold.ttf');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* formatação padrão */
+:root {
+  font-family: 'Fira Sans', Helvetica, Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --white: #f5f5ff;
+
+  --orange-50: #ffd7b2;
+  --orange-100: #ffa833;
+  --orange-200: #ff9e26;
+  --orange-300: #ff9317;
+  --orange-400: #ff8800;
+  --orange-500: #f27d00;
+  --orange-600: #e57300;
+  --orange-700: #d86900;
+  --orange-800: #a45911;
+  --orange-900: #794312;
+  --orange-black: #512e11;
+}
+
+body {
+  background-color: var(--orange-50);
+}
+
+/*
+  Scrollbar customizada
+*/
+::-webkit-scrollbar {
+  width: 12px;
+
+}
+
+::-webkit-scrollbar-track {
+  background: var(--white);
+
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--orange-400);
+  border-radius: 10px;
+  border: 2px solid var(--white);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--orange-500);
+}
+
+/* para firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--orange-400) var(--white);
+}
